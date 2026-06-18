@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Icon CDN demo</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #171a23;
+    --border: #272b38;
+    --text: #e7e9ee;
+    --muted: #8b90a0;
+    --accent: #4F46E5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 24px;
+  }
+  .card {
+    max-width: 420px;
+    width: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px 32px;
+    text-align: center;
+  }
+  img {
+    width: 96px;
+    height: 96px;
+    display: block;
+    margin: 0 auto 24px;
+  }
+  h1 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 20px;
+  }
+  code {
+    display: block;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+    color: var(--accent);
+    word-break: break-all;
+    text-align: left;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <!-- This image is NOT a local file — it's loaded over the network from
+         wherever the workflow published it. Replace YOUR-USERNAME below
+         with your actual GitHub username once Pages is live (see README). -->
+    <img src="https://YOUR-USERNAME.github.io/icon-cdn-demo/icons/icon.svg" alt="Demo icon, version 1">
+    <h1>This icon is loaded from a URL</h1>
+    <p>Not stored in this page. Change icons/icon.svg, push, and it updates here automatically.</p>
+    <code>https://YOUR-USERNAME.github.io/icon-cdn-demo/icons/icon.svg</code>
+  </div>
+</body>
+</html>
